@@ -1,0 +1,27 @@
+# Releases
+
+Because I'm not expecting anyone to follow my spammy commit log and to sift out the few worthwhile releases.
+
+Only releases on this page, not incomplete developments, experiments, or first tries.
+
+## User Programs
+
+### [Scal](https://github.com/eekee/SBCTVM_Mk2_VMUSER/raw/cfde3d3611ef56bba37b0f4fd1160438f276811d/scal.tasm)
+
+An interactive stack-based (RPN) integer calculator. Word size is that of SBTCVM itself -- 9 trits. Input is balanced ternary only. (I will add decimal later.) 
+
+May be useful for getting used to balanced ternary. I had fun inputting balanced ternary into a precursor of Scal.
+
+May also help getting used to stack operations, as stack dumps and quick help are each only a single keypress each. Note though that Scal's terminology was chosen to correspond to keypresses, it is not the same as Forth's.
+
+## Stock Code
+
+### [stack1](https://raw.githubusercontent.com/eekee/SBCTVM_Mk2_VMUSER/300be71298cd7724d20e6a8c91069c994516cdef/stack1.tasm) and [stack1pt](https://github.com/eekee/SBCTVM_Mk2_VMUSER/raw/12ed8b61ff45f735bb3bd1781954adce4f69d67f/stack1pt.tasm)
+
+Software stack code with tests and examples. Stack1 routines use reg1 and reg2. Stack1pt routines use reg1 and mempoint. I recommend stack1 because saving reg2 takes fewer instructions than saving mempoint.
+
+The push and pop routines use SBTCVM's `continue` instruction to return, which saves pasting them in everywhere. An example is provided of stack-based procedure call and return.
+
+### [tritin](https://github.com/eekee/SBCTVM_Mk2_VMUSER/raw/f25b8b3a806e8c46fa110ee5494603864de4bd19/tritin.tasm)
+
+Input balanced ternary by keyboard.
