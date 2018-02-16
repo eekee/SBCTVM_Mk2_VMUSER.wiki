@@ -1,6 +1,6 @@
 # Releases
 
-Because I'm not expecting anyone to follow my spammy commit log and to sift out the few worthwhile releases.
+Because I'm not expecting anyone to follow my spammy commit log trying to sift out the few worthwhile releases.
 
 Only releases on this page, not incomplete developments, experiments, or first tries.
 
