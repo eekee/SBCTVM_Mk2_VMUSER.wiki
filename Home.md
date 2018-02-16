@@ -16,7 +16,7 @@ It has some uses:
 * It's an interactive calculator with the exact same limits and characteristics as the machine itself. Sometimes that's useful for programmers.
 * As stock code. It has 2 stack operations routines not found below, swap and duplicate, and effectively tests the stack reset operation.
 
-It's a bit light on operations. I may add some later. I will not increase the word size or make it arbitrary precision or floating point until the necessary routines are written separately and well-tested.
+It's a bit light on operations. I may add some later. I will probably not increase the word size, and definitely won't make it arbitrary precision or floating point. Those are jobs for another calculator, one less useful for checking what SBTCVM's CPU will do. Besides, for the latter two, it'll be a while before the necessary routines are written and tested.
 
 ## Stock Code
 
