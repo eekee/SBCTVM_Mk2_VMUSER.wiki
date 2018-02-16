@@ -21,7 +21,7 @@ It's a bit light on operations. I may add some later. I will not increase the wo
 
 ### [Stack1](https://raw.githubusercontent.com/eekee/SBCTVM_Mk2_VMUSER/300be71298cd7724d20e6a8c91069c994516cdef/stack1.tasm) and [Stack1pt](https://github.com/eekee/SBCTVM_Mk2_VMUSER/raw/12ed8b61ff45f735bb3bd1781954adce4f69d67f/stack1pt.tasm)
 
-Software stack code with tests and examples. Stack1 routines use reg1 and reg2. Stack1pt routines use reg1 and mempoint. I recommend stack1 because saving reg2 takes fewer instructions than saving mempoint.
+Software stack code with tests and examples. Stack1 routines use reg1 and reg2. Stack1pt routines use reg1 and mempoint. I use stack1 because saving reg2 is slightly easier than saving mempoint, and preserving mempoint can be very useful. Having said that, some stack operations not in these files, such as swap, could be much more efficient with the use of mempoint.
 
 The push and pop routines use SBTCVM's `continue` instruction to return, which saves pasting them in everywhere. An example is provided of stack-based procedure call and return.
 
