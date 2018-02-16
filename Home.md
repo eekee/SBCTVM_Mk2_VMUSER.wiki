@@ -12,7 +12,7 @@ An interactive stack-based (RPN) integer calculator. Word size is that of SBTCVM
 
 It has some uses:
 * Getting used to balanced ternary. I had fun inputting balanced ternary into a precursor of Scal.
-* Getting used to stack operations, as stack dumps and quick help are each only a single keypress each. Note though that Scal's terminology was chosen to correspond to keypresses, it is not the same as Forth's.
+* Getting used to stack operations, as stack dumps and quick help are only a single keypress each. Note though that Scal's terminology was chosen to correspond to keypresses, it is not the same as Forth's.
 * It's an interactive calculator with the exact same limits and characteristics as the machine itself. Sometimes that's useful for programmers.
 
 It's a bit light on operations. I may add some later. I will not increase the word size or make it arbitrary precision or floating point until the necessary routines are written separately and well-tested.
